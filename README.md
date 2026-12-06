@@ -1,4 +1,4 @@
-# Dharshini C. — Portfolio
+# Dharshini C — Portfolio
 
 Static site: open `index.html` or deploy the folder to Vercel / GitHub Pages.
 
